@@ -1,0 +1,15 @@
+# Arduino build artifacts
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
